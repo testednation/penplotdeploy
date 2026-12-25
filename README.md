@@ -1,11 +1,7 @@
-<div align="center">
+<p align="left"><img src="assets/icon.png" width="96" alt="penplotdeploy icon"></p>
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# penplotdeploy
 
-  <h1>Built with AI Studio</h2>
+Placeholder repository (currently contains only this README; no application source files have been committed yet).
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+**Mirrors:** [GitHub](https://github.com/testednation/penplotdeploy) · [GitLab](https://gitlab.com/ibay770/penplotdeploy) · [GitFlic](https://gitflic.ru/project/ibay770/penplotdeploy)
